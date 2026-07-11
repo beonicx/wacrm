@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     default: "wacrm",
     template: "%s — wacrm",
   },
-  description: "Self-hostable CRM template for WhatsApp.",
+  description: "BeonicX's CRM for WhatsApp.",
   robots: {
     index: false,
     follow: false,
