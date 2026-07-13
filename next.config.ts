@@ -65,6 +65,15 @@ const SECURITY_HEADERS = [
 
 const nextConfig: NextConfig = {
   /**
+   * Turbopack root directory.
+   *
+   * Silences the workspace root inference warning when multiple lockfiles
+   * are detected. Explicitly sets this project's directory as the root.
+   */
+  turbopack: {
+    root: __dirname,
+  },
+  /**
    * Cache-Control policy.
    *
    * Why this exists:
