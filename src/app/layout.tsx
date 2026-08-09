@@ -22,7 +22,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "wacrm",
+    default: "BeonicX WhatsAppCRM",
     template: "%s — wacrm",
   },
   description: "BeonicX's CRM for WhatsApp.",
